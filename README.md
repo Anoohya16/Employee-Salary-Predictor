@@ -27,7 +27,3 @@ This project predicts employee salary based on years of experience using a Linea
 * Salary_Prediction.py - Python script version
 * salary_dataset.csv - Dataset
 * requirements.txt - Required Python packages
-
-## Author
-
-Anoohya Nuka
